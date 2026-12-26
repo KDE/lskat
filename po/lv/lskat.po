@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: lskat\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:01+0000\n"
-"PO-Revision-Date: 2024-11-12 20:22+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -80,7 +81,7 @@ msgstr "Kārava"
 #, kde-format
 msgctxt "trump name"
 msgid "Grand"
-msgstr "Trumpis"
+msgstr "Grands"
 
 #: deck.cpp:167
 #, kde-format
@@ -213,7 +214,7 @@ msgstr "nenosaukts"
 #, kde-format
 msgctxt "@title:window"
 msgid "Card Deck Selection"
-msgstr "Karšu kavas atlase"
+msgstr "Kāršu kavas atlase"
 
 #. i18n: ectx: property (title), widget (QGroupBox, previerGroupBox)
 #: fromlibkdegames/kgamecardselector.ui:23
@@ -247,7 +248,7 @@ msgstr ""
 #: lskatui.rc:10
 #, kde-format
 msgid "&Game"
-msgstr "&Partija"
+msgstr "&Spēle"
 
 #. i18n: ectx: Menu (settings)
 #: lskatui.rc:12
@@ -259,7 +260,7 @@ msgstr "Ie&statījumi"
 #: lskatui.rc:24
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: main.cpp:80
 #, kde-format
@@ -274,7 +275,7 @@ msgstr "„LSkat“: darbvirsmas kāršu spēle"
 #: main.cpp:84
 #, kde-format
 msgid "(c) 1995-2007, Martin Heni"
-msgstr "(c) 1995—2007, Martin Heni"
+msgstr "(c) 1995–2007, Martin Heni"
 
 #: main.cpp:89
 #, kde-format
@@ -324,7 +325,7 @@ msgstr "Palaist spēli demonstrācijas (automātiskā) režīmā"
 #: mainwindow.cpp:80
 #, kde-format
 msgid "Installation error: No theme list found."
-msgstr "Instalācijas kļūda: nav atrasts motīvu saraksts,"
+msgstr "Instalācijas kļūda: nav atrasts motīvu saraksts."
 
 #: mainwindow.cpp:126
 #, kde-format
@@ -334,7 +335,7 @@ msgstr "Instalācijas kļūda: motīva datnes kļūda."
 #: mainwindow.cpp:144
 #, kde-format
 msgid "Welcome to Skat! Please start a new game."
-msgstr "Sveicināti „Skat“! Sāciet jaunu spēli."
+msgstr "Laipni lūdzam „Skat“! Sāciet jaunu spēli."
 
 #: mainwindow.cpp:331
 #, kde-format
@@ -355,7 +356,7 @@ msgstr "Notīra visu laiku statistiku, kas tiek glabāta par visām sesijām."
 #: mainwindow.cpp:364
 #, kde-format
 msgid "Ends a currently played game. No winner will be declared."
-msgstr "Pārtrauc aktīvo spēli. Uzvarētājs nav noteikts."
+msgstr "Pārtrauc aktīvo spēli. Uzvarētājs netiks noteikts."
 
 #: mainwindow.cpp:369
 #, kde-format
@@ -372,7 +373,7 @@ msgstr "Spēlētājs, kurš sāk"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change starting player"
-msgstr "Maina spēlētāju, kurš sāk"
+msgstr "Mainīt spēlētāju, kurš sāk"
 
 #: mainwindow.cpp:376
 #, kde-format
@@ -395,18 +396,18 @@ msgstr "&2. spēlētājs"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Player &1 Played By"
-msgstr "&1 spēlētājs spēlē kā"
+msgstr "&1. spēlētājs spēlē kā"
 
 #: mainwindow.cpp:387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change who plays player 1"
-msgstr "Mainīt, kurš spēlē kā 1. spēlētājs."
+msgstr "Mainīt, kurš spēlē kā 1. spēlētājs"
 
 #: mainwindow.cpp:388
 #, kde-format
 msgid "Changing who plays player 1."
-msgstr "Maina kurš spēlē kā 1. spēlētājs."
+msgstr "Maina, kurš spēlē kā 1. spēlētājs."
 
 #: mainwindow.cpp:390
 #, kde-format
@@ -430,7 +431,7 @@ msgstr "&2. spēlētājs spēlē kā"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change who plays player 2"
-msgstr "Mainīt, kurš spēlē kā 2. spēlētājs."
+msgstr "Mainīt, kurš spēlē kā 2. spēlētājs"
 
 #: mainwindow.cpp:401
 #, kde-format
@@ -452,13 +453,13 @@ msgstr "Mainīt motīvu"
 #: mainwindow.cpp:416
 #, kde-format
 msgid "Changing theme."
-msgstr "Maina motīvu"
+msgstr "Maina motīvu."
 
 #: mainwindow.cpp:420
 #, kde-format
 msgctxt "@action"
 msgid "Select &Card Deck…"
-msgstr "Atlasīt &kāršu kavu..."
+msgstr "Atlasīt &kāršu kavu…"
 
 #: mainwindow.cpp:422
 #, kde-format
@@ -469,13 +470,13 @@ msgstr "Konfigurēt kāršu kavas"
 #: mainwindow.cpp:423
 #, kde-format
 msgid "Choose how the cards should look."
-msgstr "Izvēlēties kāršu izskatu."
+msgstr "Izvēlas kāršu izskatu."
 
 #: mainwindow.cpp:427
 #, kde-format
 msgctxt "@action"
 msgid "&Change Player Names…"
-msgstr "&Mainīt spēlētāju vārdus..."
+msgstr "&Mainīt spēlētāju vārdus…"
 
 #: mainwindow.cpp:498
 #, kde-format
@@ -486,7 +487,7 @@ msgstr "Vai tiešām vēlaties izdzēst visus statistikas datus?"
 #, kde-format
 msgctxt "@info"
 msgid "Dealing cards…"
-msgstr "Dala kārtis..."
+msgstr "Dala kārtis…"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, NameDialog)
 #: namedialog.ui:14
